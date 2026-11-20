@@ -1,6 +1,8 @@
 """Analytical queries: restaurant ranking per city and location search."""
 from app.db import get_connection
 
+import utils.transport
+import utils.session
 RANK_BY_CITY_QUERY = """
     WITH restaurant_scores AS (
         -- One row per restaurant that has enough reviews
