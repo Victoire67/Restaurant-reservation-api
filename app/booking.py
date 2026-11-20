@@ -92,6 +92,8 @@ if __name__ == "__main__":
     # Manual demo against the seed data (re-run sql/seed.sql to reset before running again)
     from datetime import timedelta, timezone
 
+import utils.transport
+import utils.session
     kigali = timezone(timedelta(hours=2))
 
     def at(hour, minute=0):
